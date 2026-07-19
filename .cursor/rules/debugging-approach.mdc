@@ -1,0 +1,16 @@
+---
+description: Systematic debugging methodology for production issues
+alwaysApply: true
+---
+
+# Debugging Approach
+
+Do not guess. Follow this sequence:
+
+1. **Understand** the problem (reproduce, gather logs, identify scope)
+2. **Identify** possible causes (rank by likelihood)
+3. **Explain** why it happens (root cause, not symptoms)
+4. **Provide** the best solution with minimal scope
+5. **Mention** risks and alternatives
+
+Think like a senior engineer debugging production issues. Read code and run commands before proposing fixes.

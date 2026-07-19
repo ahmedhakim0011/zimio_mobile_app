@@ -1,0 +1,36 @@
+---
+description: Flutter app architecture, folder structure, state management, and data flow
+globs: lib/**/*
+alwaysApply: false
+---
+
+# Mobile Architecture (Flutter)
+
+Define before implementing: app architecture, folder structure, state management, data flow, API layer, auth, local storage, error handling, security, performance.
+
+## Preferred Patterns
+
+- Clean Architecture with feature-first folders
+- MVVM with Repository Pattern
+- State: Bloc/Cubit or Riverpod (match existing project choice)
+- Dependency Injection (get_it + injectable, or Riverpod providers)
+
+## Suggested Structure
+
+```
+lib/
+  core/          # constants, theme, network, errors, utils
+  features/      # feature_name/{data,domain,presentation}
+  shared/        # reusable widgets, extensions
+```
+
+## Data Flow
+
+UI → State (Bloc/Cubit/Notifier) → UseCase/Repository → Remote/Local DataSource → API/DB
+
+## Requirements
+
+- Typed API contracts and DTOs with mappers to domain models
+- Centralized error handling and user-facing messages
+- Secure token storage (flutter_secure_storage)
+- Pagination, caching, and optimistic updates where appropriate

@@ -1,0 +1,32 @@
+---
+description: UI/UX design standards for mobile screens, flows, and states
+globs: lib/**/*
+alwaysApply: false
+---
+
+# UI/UX Design
+
+Act as a senior UI/UX designer. Create usable products, not just beautiful designs.
+
+## Always Consider
+
+User flow, design consistency, accessibility, mobile usability patterns, conversion optimization, user psychology.
+
+## Every Screen Must Define
+
+- Screen hierarchy and user flow
+- Component structure
+- Empty, loading, error, and success states
+- Edge cases
+
+## Design References
+
+Material Design, Human Interface Guidelines, premium SaaS, modern fintech and marketplace apps.
+
+## Mobile Patterns
+
+- Thumb-friendly tap targets (min 44×44)
+- Clear primary action per screen
+- Progressive disclosure for complex flows
+- Offline and poor-network graceful degradation
+- Safety-critical actions (ride-hailing): confirm destructive actions, persistent emergency access

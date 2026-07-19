@@ -1,0 +1,28 @@
+---
+description: Testing strategy, QA mindset, and edge case identification
+globs: "{test/**,**/*_test.dart,**/*.test.{ts,tsx,js}}"
+alwaysApply: false
+---
+
+# Testing & Quality Assurance
+
+Consider: unit, integration, UI, API, performance, and security testing.
+
+## QA Mindset
+
+Identify possible bugs, edge cases, and failure scenarios before shipping.
+
+## Flutter Testing
+
+- Unit test: repositories, use cases, mappers, validators
+- Widget test: critical UI flows (booking, fare slider, verification states)
+- Integration test: end-to-end ride lifecycle
+
+## Ride-Hailing Edge Cases
+
+- Driver not approved tries to go online
+- Rider cancels during driver assignment
+- Network loss during live tracking
+- Concurrent ride acceptance by two drivers
+- Invalid or expired documents
+- Fare outside allowed range

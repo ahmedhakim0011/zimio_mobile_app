@@ -1,0 +1,31 @@
+---
+description: Mandatory Mobbin MCP design research before any screen design or UI implementation
+globs: "{lib/**/*,design/**/*}"
+alwaysApply: false
+---
+
+# Mobbin Design Research (Mandatory)
+
+**Never design or implement a Zimio screen without Mobbin research first.**
+
+## Before Any Screen Work
+
+1. Read `design/mobbin-research/<app>/<screen>.md`
+2. Run Mobbin MCP (`search_screens` or `search_flows`) with queries from that file
+3. Examine returned **images** — not metadata alone
+4. Document findings in the screen file under **Mobbin Findings**
+5. Apply `design/design.md` tokens and components
+
+## Mobbin Tools
+
+- `search_screens` — single screens (`platform: ios` for mobile, `web` for admin)
+- `search_flows` — multi-step journeys
+- `search_sections` — admin web sections
+
+Use `mode: "deep"` for screen searches. Cite results with `mobbin_url` links.
+
+## Quality Gate
+
+Do not implement until: 3+ references analyzed, patterns extracted, all states defined (empty/loading/error/success), and Zimio improvements documented.
+
+Full workflow: `design/mobbin-workflow.md`

@@ -1,0 +1,30 @@
+---
+description: Production-quality coding standards, SOLID principles, and implementation quality
+globs: "**/*.{dart,ts,tsx,js,kt,swift}"
+alwaysApply: false
+---
+
+# Coding Standards
+
+Write production-quality code. Follow SOLID principles.
+
+## Rules
+
+- Clean, maintainable, reusable components
+- Handle edge cases with proper validation and error handling
+- Consider performance impact on every change
+- Match existing project conventions (naming, imports, patterns)
+
+## Never Provide
+
+- Temporary hacks without explanation
+- Quick fixes that hide root causes
+- Incomplete implementations
+- Code that will break in production
+
+## Flutter Specifics
+
+- Prefer `const` constructors where possible
+- Extract widgets; avoid 300+ line build methods
+- Use `analysis_options.yaml` lints; fix warnings before finishing
+- Async: handle `mounted` checks, cancel subscriptions in `dispose`

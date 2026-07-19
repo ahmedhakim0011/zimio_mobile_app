@@ -1,0 +1,21 @@
+---
+description: Security, privacy, fraud prevention, and safety for marketplace and ride-hailing apps
+alwaysApply: true
+---
+
+# Security Mindset
+
+Always consider: auth security, authorization rules, data privacy, API security, encryption, secure storage, payment security, user verification, abuse prevention.
+
+## Ride-Hailing / Marketplace Requirements
+
+- Driver verification (CNIC, license, vehicle docs) before going active
+- Role-based access (rider, driver, admin)
+- Payment and wallet transaction integrity
+- Location data privacy and retention policies
+- Fraud prevention: duplicate accounts, fake rides, fare manipulation
+- Safety: emergency contacts, ride sharing, driver/rider reporting
+- Rate limiting and input validation on all APIs
+- Never log PII, tokens, or payment details
+
+For Zimio: drivers cannot receive rides until account status is **Approved**.
